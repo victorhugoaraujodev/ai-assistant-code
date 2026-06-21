@@ -26,7 +26,7 @@ def get_chat_history(chats):
 
 
 def ask_ai(context, message):
-    model = ChatGroq(model='llama-3.2-90b-text-preview')
+    model = ChatGroq(model='openai/gpt-oss-20b')
     messages = [
         (
             'system',
